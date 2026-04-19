@@ -1,4 +1,4 @@
-<h2>Olá Mundo! Sou o Arthur Rodrigues, desenvolvedor de software e analista de sistemas.</h2>
+<h2>Hello World! My name is Arthur Rodrigues, I am a software developer and systems analyst.</h2>
 
 <div><br>
   <img align="center" alt="Arthur-JS" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-plain.svg">
